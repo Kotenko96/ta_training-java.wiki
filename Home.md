@@ -1,0 +1,2 @@
+
+com.epam.training.student_name_surname
